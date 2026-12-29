@@ -2,16 +2,57 @@ form{
     display: flex;
     flex-direction: column;
     margin: auto;
-    padding: 10px;
+    width: 500px;
+    padding: 20px;
     align-items: center;
     justify-content: center;
+    border: 1px solid burlywood;
 }
 .error-message{
     color: red;
+}
+h2{
+    color: #C2A77C;
+}
+p{
+    margin: 10px 0px;
+    font-size: 20px;
+}
+label{
+    font-size: 20px;
 }
 .item-center{
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 10px;
+    gap: 5px;
+}
+.input{
+    height: 30px;
+    width: 300px;
+    background-color: whitesmoke;
+    border: 1px solid #C2A77C;
+    padding: 10px;
+    border-radius: 5px;
+}
+select{
+   height: 30px;
+   border: 1px solid #C2A77C; 
+}
+.formbody{
+    display: flex;
+    flex-direction: column;
+    /* margin: auto; */
+}
+.btn{
+    background-color: #C2A77C;
+    color: white;
+    padding: 20px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    border: #C2A77C;
+    cursor: pointer;
 }
